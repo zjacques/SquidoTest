@@ -1,0 +1,4 @@
+repository "SquidoVRTest/SquidoVRTest@3573665858177@cloud"
+  path "/"
+    br "/main"
+    co "/main"
